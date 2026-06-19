@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white antialiased overflow-hidden select-none;
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply bg-white/5 backdrop-blur-2xl border border-white/10;
+  }
+
+  .glass-card {
+    @apply bg-[#111827]/60 backdrop-blur-xl border border-white/5 rounded-2xl;
+  }
+
+  .glass-input {
+    @apply bg-white/5 border border-white/10 focus:border-accent/50 focus:ring-1 focus:ring-accent/50 transition-all outline-none;
+  }
+
+  .premium-glow {
+    @apply shadow-[0_0_30px_rgba(59,130,246,0.15)];
+  }
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-white/5 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-white/10;
+}
+
+/* Framer Motion Layout Transitions */
+.layout-transition {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
